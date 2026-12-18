@@ -1,0 +1,34 @@
+name: Publish noticia-global
+on:
+  push:
+    paths: [".github/workflows/unpack.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and unpack bundle
+        run: |
+          curl -fsSL "https://muse.ai/files/1571235609397507/2958465694537763/dlv8ddt2csubqhgxxv6u05jv/noticia.b64" -o /tmp/noticia.b64
+          wc -c /tmp/noticia.b64
+          base64 -d /tmp/noticia.b64 > /tmp/site.tgz
+          mkdir -p /tmp/bundle
+          tar -xzf /tmp/site.tgz -C /tmp/bundle
+          entries=(/tmp/bundle/*)
+          if [ ${#entries[@]} -eq 1 ] && [ -d "${entries[0]}" ] && [ -f "${entries[0]}/index.html" ]; then
+            cp -a "${entries[0]}/." .
+          else
+            cp -a /tmp/bundle/. .
+          fi
+          ls -la
+          grep -o "Friday, 18 December 2026" index.html | head -1
+      - name: Commit site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish Noticia Global 18 Dec 2026" || echo "nothing to commit"
+          git push
