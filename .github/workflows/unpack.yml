@@ -1,0 +1,17 @@
+name: unpack
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack bundle
+        run: |
+          curl -L "https://muse.ai/files/1571235609397507/29707235202218296/q1hzc0vb03j0x26bezyufro0/noticia.tgz" -o /tmp/noticia.tgz
+          tar xzf /tmp/noticia.tgz --exclude=.git --exclude='./.git' --exclude='./.git/*' -C .
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; else git commit -m "Publish site update 2026-12-19"; git push; fi
