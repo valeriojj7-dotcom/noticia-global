@@ -14,3 +14,6 @@ Real file photographs from Wikimedia Commons; each article caption links to its 
 - un-unifil-lebanon-phased-withdrawal-2027: File photo: UNIFIL peacekeepers in Lebanon. Irish Defence Forces, CC BY 2.0, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:UNIFIL_(8878253869).jpg
 - tanzania-dar-es-salaam-floods-eight-dead: File photo: flooding in central Dar es Salaam — not from this week's floods. NotYetUhuru, CC BY-SA 4.0, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Floods_in_Dar_es_Salaam_city_centre.jpg
 - us-blacklists-47-entities-ai-chip-diversion: File photo: an Nvidia GPU chip. Phiarc, CC BY-SA 4.0, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:NVidia_GK107-860-A2.jpg
+- syria-nepal-un-probe-peacekeepers-killed: File photo: UNDOF base near Quneitra crossing. Imrich, CC BY, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Undof1.jpg
+- costa-rica-extradites-suspected-drug-ringleader-us: File photo: San Jose, Costa Rica. Wikipedro, CC BY-SA 3.0, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:4-_Vue_San_Jose.jpg
+- colombia-congress-passes-watered-down-tax-reform: File photo: National Capitol, Bogota. Via Wikimedia Commons, CC BY. https://commons.wikimedia.org/wiki/File:Capitolio_nacional_(Bogot%C3%A1).jpg
